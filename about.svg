@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="396" viewBox="0 0 1000 396" role="img" aria-label="About Nischal">
+<defs><clipPath id="c"><rect width="1000" height="396" rx="26"/></clipPath><linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="2000 0" dur="8s" repeatCount="indefinite"/></linearGradient><linearGradient id="g0" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient><linearGradient id="g1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#fb923c"/></linearGradient><linearGradient id="g2" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<style>.m{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace}.s{font-family:'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+.fl{animation:fl 5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1000" height="396" fill="#090c1a"/>
+<rect width="1000" height="56" fill="#0d1124"/>
+<rect y="56" width="1000" height="1" fill="#fff" fill-opacity=".07"/>
+<circle cx="36" cy="28" r="6.5" fill="#ff5f57"/><circle cx="58" cy="28" r="6.5" fill="#febc2e"/><circle cx="80" cy="28" r="6.5" fill="#28c840"/>
+<text x="500" y="33" class="m" text-anchor="middle" font-size="13" fill="#6f7ca6">nischal@kathmandu: ~/about</text>
+<text x="40" y="112" class="m" font-size="21" fill="#34d399">&gt;</text>
+<text x="74" y="112" class="m" font-size="21" fill="#e6ebff">Nischal Naharki — CS student, developer, creator</text>
+<rect x="72" y="86" width="625.6" height="38" fill="#090c1a">
+<animate attributeName="x" values="72;72;697.6;697.6;72" keyTimes="0;0.0667;0.2667;.94;1" dur="12.0s" repeatCount="indefinite"/>
+<animate attributeName="width" values="625.6;625.6;0;0;625.6" keyTimes="0;0.0667;0.2667;.94;1" dur="12.0s" repeatCount="indefinite"/>
+</rect>
+<rect x="74" y="90" width="10" height="28" fill="#22d3ee">
+<animate attributeName="x" values="74;74;683.6;683.6;74" keyTimes="0;0.0667;0.2667;.94;1" dur="12.0s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0667;0.3067;1" calcMode="discrete" dur="12.0s" repeatCount="indefinite"/>
+</rect>
+<text x="40" y="158" class="m" font-size="21" fill="#34d399">&gt;</text>
+<text x="74" y="158" class="m" font-size="21" fill="#e6ebff">Software · AI · EdTech · Product design</text>
+<rect x="72" y="132" width="511.3" height="38" fill="#090c1a">
+<animate attributeName="x" values="72;72;583.3;583.3;72" keyTimes="0;0.3000;0.5000;.94;1" dur="12.0s" repeatCount="indefinite"/>
+<animate attributeName="width" values="511.3;511.3;0;0;511.3" keyTimes="0;0.3000;0.5000;.94;1" dur="12.0s" repeatCount="indefinite"/>
+</rect>
+<rect x="74" y="136" width="10" height="28" fill="#22d3ee">
+<animate attributeName="x" values="74;74;569.3;569.3;74" keyTimes="0;0.3000;0.5000;.94;1" dur="12.0s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3000;0.5400;1" calcMode="discrete" dur="12.0s" repeatCount="indefinite"/>
+</rect>
+<text x="40" y="204" class="m" font-size="21" fill="#34d399">&gt;</text>
+<text x="74" y="204" class="m" font-size="21" fill="#e6ebff">Learning, building, creating technology that matters</text>
+<rect x="72" y="178" width="676.4" height="38" fill="#090c1a">
+<animate attributeName="x" values="72;72;748.4;748.4;72" keyTimes="0;0.5333;0.7333;.94;1" dur="12.0s" repeatCount="indefinite"/>
+<animate attributeName="width" values="676.4;676.4;0;0;676.4" keyTimes="0;0.5333;0.7333;.94;1" dur="12.0s" repeatCount="indefinite"/>
+</rect>
+<rect x="74" y="182" width="10" height="28" fill="#22d3ee">
+<animate attributeName="x" values="74;74;734.4;734.4;74" keyTimes="0;0.5333;0.7333;.94;1" dur="12.0s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.5333;0.7733;1" calcMode="discrete" dur="12.0s" repeatCount="indefinite"/>
+</rect>
+<g class="fl" style="animation-delay:0s">
+<rect x="40" y="248" width="280" height="118" rx="20" fill="#0f1428" stroke="#fff" stroke-opacity=".08"/>
+<rect x="41" y="248" width="278" height="118" rx="20" fill="url(#g0)" fill-opacity=".06"/>
+<rect x="68" y="248" width="64" height="3" rx="1.5" fill="url(#g0)"/>
+<text x="68" y="306" class="s" font-size="48" font-weight="800" fill="url(#g0)">#64</text>
+<text x="68" y="333" class="m" font-size="12.5" letter-spacing="1.6" fill="#9aa8d2">ENTRANCE RANK · TU CSIT</text>
+<text x="68" y="352" class="s" font-size="13" fill="#5f6c95">out of 8,500+ students</text>
+</g><g class="fl" style="animation-delay:1.2s">
+<rect x="360" y="248" width="280" height="118" rx="20" fill="#0f1428" stroke="#fff" stroke-opacity=".08"/>
+<rect x="361" y="248" width="278" height="118" rx="20" fill="url(#g1)" fill-opacity=".06"/>
+<rect x="388" y="248" width="64" height="3" rx="1.5" fill="url(#g1)"/>
+<text x="388" y="306" class="s" font-size="48" font-weight="800" fill="url(#g1)">86K+</text>
+<text x="388" y="333" class="m" font-size="12.5" letter-spacing="1.6" fill="#9aa8d2">YOUTUBE VIEWS</text>
+<text x="388" y="352" class="s" font-size="13" fill="#5f6c95">StepUp Academy</text>
+</g><g class="fl" style="animation-delay:2.4s">
+<rect x="680" y="248" width="280" height="118" rx="20" fill="#0f1428" stroke="#fff" stroke-opacity=".08"/>
+<rect x="681" y="248" width="278" height="118" rx="20" fill="url(#g2)" fill-opacity=".06"/>
+<rect x="708" y="248" width="64" height="3" rx="1.5" fill="url(#g2)"/>
+<text x="708" y="306" class="s" font-size="48" font-weight="800" fill="url(#g2)">34</text>
+<text x="708" y="333" class="m" font-size="12.5" letter-spacing="1.6" fill="#9aa8d2">VIDEOS PUBLISHED</text>
+<text x="708" y="352" class="s" font-size="13" fill="#5f6c95">Physics · Chemistry · Math · English</text>
+</g>
+</g>
+<rect x="1" y="1" width="998" height="394" rx="25" fill="none" stroke="url(#bd)" stroke-opacity=".6" stroke-width="1.5"/>
+</svg>
